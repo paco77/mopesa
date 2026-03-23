@@ -1,0 +1,21 @@
+
+  Migration name  Batch / Status  
+  0001_01_01_000000_create_users_table  [1] Ran  
+  0001_01_01_000001_create_cache_table  [1] Ran  
+  0001_01_01_000002_create_jobs_table  [1] Ran  
+  2025_08_14_170933_add_two_factor_columns_to_users_table  [1] Ran  
+  2026_02_06_052934_create_manufacturers_table  [1] Ran  
+  2026_02_09_212208_create_wheels_table  [2] Ran  
+  2026_02_09_233038_create_orders_table  [3] Ran  
+  2026_02_11_000007_add_time_to_orders_table  [4] Ran  
+  2026_02_12_224454_add_operator_to_table__orders  [5] Ran  
+  2026_02_16_032722_add_parent_order_id_to_orders_table  [6] Ran  
+  2026_02_17_214505_create_operators_table  [7] Ran  
+  2026_02_17_233420_add_pressure_min_real_to_orders_table  [8] Ran  
+  2026_02_23_000000_create_wips_table  [9] Ran  
+  2026_02_23_000001_add_dual_wheels_to_wips_table  [10] Ran  
+  2026_02_23_000002_change_wip_wheels_to_json  [11] Ran  
+  2026_02_23_220508_add_wip_id_and_side_to_orders_table  [14] Ran  
+  2026_02_25_221002_add_fields_to_wheels_table  [13] Ran  
+  2026_02_25_231445_add_axle_fields_to_wips_table  Pending  
+
